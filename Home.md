@@ -3,3 +3,5 @@
 
 [Non-Functional Requirements](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Non-Functional-Requirements)
 
+[Use-Case Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Use-Case-Diagram)
+
