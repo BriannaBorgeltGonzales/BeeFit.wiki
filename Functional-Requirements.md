@@ -21,3 +21,4 @@
 | 18 | A user should be able to remove friends | Medium | None |
 | 19 | A user should be able to recover data if they delete the app | Low | None |
 | 20 | A user should be able to sign-in to their account on other devices | High | None |
+| 21 | A user should be able to report technical issues | High | None |
