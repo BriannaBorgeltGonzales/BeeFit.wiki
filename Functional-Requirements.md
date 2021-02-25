@@ -22,3 +22,6 @@
 | 19 | A user should be able to recover data if they delete the app | Low | Extends #20 |
 | 20 | A user should be able to sign-in to their account on other devices | High | None |
 | 21 | A user should be able to report technical issues | High | Extends #4 |
+| 22 | A user should be able to register | High | None |
+| 23 | A user should be able to Login | High | None |
+| 24 | A user should be able to Logout | High | None |
