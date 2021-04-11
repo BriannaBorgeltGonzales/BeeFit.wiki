@@ -8,3 +8,5 @@
 [Improved Use-Case Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Improved-Use-Case-Diagram)
 
 [Registration Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Login-Sequence-Diagram)
