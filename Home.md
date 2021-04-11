@@ -10,3 +10,5 @@
 [Registration Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Login-Sequence-Diagram)
+
+[Create Workout Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Create-Workout-Sequence-Diagram)
