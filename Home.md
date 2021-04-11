@@ -6,3 +6,5 @@
 [Use-Case Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Use-Case-Diagram)
 
 [Improved Use-Case Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Improved-Use-Case-Diagram)
+
+[Registration Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Registration-Sequence-Diagram)
