@@ -12,3 +12,25 @@
 [Login Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Login-Sequence-Diagram)
 
 [Create Workout Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Create-Workout-Sequence-Diagram)
+
+[Add Exercises To Workouts Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Add-Exercises-To-Workouts-Sequence-Diagram)
+
+[Add Friends Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Add-Friends-Sequence-Diagram)
+
+[Cancel Workout Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Cancel-Workout-Sequence-Diagram)
+
+[Change Exercises Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Change-Exercises-Sequence-Diagram)
+
+[Complain App Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Complain-App-Sequence-Diagram)
+
+[Create Exercises Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Create-Exercises-Sequence-Diagram)
+
+[Delete Exercises Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Delete-Exercises-Sequence-Diagram)
+
+[Delete Workouts Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Delete-Workouts-Sequence-Diagram)
+
+[Logout Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Logout-Sequence-Diagram)
+
+[Perform Workouts Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Perform-Workouts-Sequence-Diagram)
+
+[Recover Data Sequence Diagram](https://github.com/BriannaBorgeltGonzales/BeeFit/wiki/Recover-Data-Sequence-Diagram)
