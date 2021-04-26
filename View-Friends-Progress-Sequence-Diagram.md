@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/BriannaBorgeltGonzales/BeeFit/main/pics/ViewFriendsProgressSequenceDiagram.png)
